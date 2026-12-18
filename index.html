@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Semana Barata — feche a semana de comida sem estourar o orçamento</title>
+<meta name="description" content="Cardápio de 7 dias, lista de compras com destino para cada parte do alimento e custo por marmita calculado com os preços que você pagou. Pré-venda R$ 27, garantia de 7 dias.">
+<style>
+:root{--navy:#123524;--green:#1E7A46;--yel:#F2C230;--light:#EFF6EE;--ink:#243028;--mut:#5A6B5E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.55;background:#fff}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#fff;padding:44px 0 36px}
+.kicker{color:var(--yel);font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+h1{font-size:32px;line-height:1.15;margin:10px 0 12px}
+.sub{font-size:17px;color:#DDE8DD}
+.cta{display:inline-block;background:var(--yel);color:var(--navy);font-weight:800;font-size:17px;padding:15px 26px;border-radius:10px;text-decoration:none;margin-top:20px}
+.cta small{display:block;font-weight:600;font-size:13px}
+section{padding:32px 0}
+h2{font-size:23px;color:var(--navy);margin-bottom:12px}
+p{margin-bottom:12px}
+.leaks{display:grid;gap:10px;margin:14px 0}
+.leak{background:var(--light);border-left:5px solid var(--green);padding:12px 14px;border-radius:6px}
+.leak b{color:var(--navy)}
+.mods{display:grid;gap:10px;margin:14px 0}
+.mod{border:1.5px solid #C9D8C9;border-radius:10px;padding:13px 15px}
+.mod b{color:var(--navy)}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--green);color:#fff;margin-left:6px;vertical-align:2px}
+.tag.soon{background:#E8EFE8;color:var(--mut)}
+.calc{background:var(--navy);color:#fff;border-radius:14px;padding:22px}
+.calc h2{color:#fff}
+.calc label{display:block;font-size:14px;margin:12px 0 4px;color:#DDE8DD}
+.calc input{width:100%;padding:12px;border-radius:8px;border:0;font-size:17px}
+.calc .out{background:#fff;color:var(--navy);border-radius:10px;padding:14px;margin-top:16px;font-size:16px}
+.calc .out b{font-size:22px;color:var(--green)}
+.price{background:var(--light);border-radius:14px;padding:22px;text-align:center}
+.price .big{font-size:40px;font-weight:800;color:var(--navy)}
+.price .old{color:var(--mut);text-decoration:line-through}
+.faq details{border-bottom:1px solid #E2EBE2;padding:12px 0}
+.faq summary{font-weight:700;color:var(--navy);cursor:pointer}
+.wa{background:#E9F7EE;border:1.5px solid var(--green);border-radius:14px;padding:20px;text-align:center}
+.wa a{display:inline-block;background:var(--green);color:#fff;font-weight:800;padding:13px 22px;border-radius:10px;text-decoration:none;margin-top:8px}
+footer{background:var(--navy);color:#C9D8C9;padding:24px 0;font-size:13.5px;text-align:center}
+.note{font-size:13px;color:var(--mut)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="kicker">Semana Barata · Pré-venda</div>
+<h1>Por que o dinheiro da comida acaba antes do fim do mês?</h1>
+<p class="sub">Feche a semana com cardápio de 7 dias, lista de compras com destino para cada parte do alimento e o custo da sua marmita calculado com os preços que você pagou — usando casca, talo e sobra em vez de jogar fora.</p>
+<a class="cta" href="https://pay.kiwify.com.br/Kkkg6XX">Quero fechar minha semana<small>R$ 27 na pré-venda · Pix, cartão ou boleto · garantia de 7 dias</small></a>
+</div></header>
+
+<section><div class="wrap">
+<h2>O dinheiro não some. Ele vaza em três lugares.</h2>
+<div class="leaks">
+<div class="leak"><b>Compra sem destino.</b> O item entra na sacola sem refeição marcada — e morre esquecido na geladeira.</div>
+<div class="leak"><b>Desperdício invisível.</b> Casca, talo e sobra vão para o lixo levando parte do que você pagou.</div>
+<div class="leak"><b>Delivery de emergência.</b> No dia em que falta plano, sobra taxa de entrega.</div>
+</div>
+<p>A Semana Barata ataca os três, na ordem: primeiro você enxerga o vazamento, depois compra com destino, fecha a semana no papel e descobre quanto custa a sua marmita.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="calc">
+<h2>Faça a conta da sua marmita</h2>
+<label>Quanto custou a compra da semana (R$)</label>
+<input id="compra" type="number" inputmode="decimal" value="127.30">
+<label>Quantas marmitas essa compra rende</label>
+<input id="qtd" type="number" inputmode="numeric" value="10">
+<label>Quanto custa um delivery na sua casa (R$)</label>
+<input id="delivery" type="number" inputmode="decimal" value="22.00">
+<div class="out" id="saida"></div>
+<p class="note" style="color:#B9CDB9;margin-top:10px">A conta usa os seus números. Nenhum valor de economia é prometido: quem mostra a sua economia real é a planilha, com os seus preços.</p>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>O que você recebe</h2>
+<div class="mods">
+<div class="mod"><b>M0 — Diagnóstico</b><span class="tag">já liberado</span><br>Enxergue os 3 vazamentos da sua casa com a folha de diagnóstico de 1 dia.</div>
+<div class="mod"><b>M1 — Lista-base que rende</b><span class="tag soon">no cronograma</span><br>Comprar com destino: cada item nasce com refeição e reaproveitamento marcados.</div>
+<div class="mod"><b>M2 — Cardápio de 7 dias</b><span class="tag soon">no cronograma</span><br>A semana fechada no papel, com reaproveitamento planejado. Inclui o cardápio + lista em 1 página para compartilhar no WhatsApp.</div>
+<div class="mod"><b>M3 — Preparo em lote + custo por marmita</b><span class="tag">planilha já liberada</span><br>A planilha guiada que calcula o custo da sua marmita com os seus preços.</div>
+<div class="mod"><b>M4 — Aproveitamento integral seguro</b><span class="tag soon">no cronograma</span><br>Casca, talo e sobra sem risco: higienização, conservação e o que não reaproveitar.</div>
+<div class="mod"><b>M5 — Proteína barata segura + rotina</b><span class="tag soon">no cronograma</span><br>Refeições proteicas sem estourar o orçamento e a rotina para repetir a semana.</div>
+</div>
+<p><strong>Cronograma da pré-venda, sem letra miúda:</strong> você entra agora com o M0, a planilha guiada e a cartilha de 1 página. M1 e M2 liberam até 7 dias depois do fechamento da pré-venda validada; M4 e M5 até 14 dias. Se a pré-venda não validar, você é avisado e pode pedir o reembolso integral dentro da garantia.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="price">
+<p class="old">Preço cheio: R$ 37</p>
+<p class="big">R$ 27</p>
+<p>na pré-venda · Pix em destaque, cartão ou boleto</p>
+<p><strong>Garantia de 7 dias:</strong> não gostou, pede o reembolso e pronto.</p>
+<a class="cta" href="https://pay.kiwify.com.br/Kkkg6XX">Entrar na pré-venda<small>Acesso imediato após a confirmação do pagamento</small></a>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="wa">
+<h2 style="margin-bottom:6px">Quer primeiro o cardápio gratuito?</h2>
+<p>Receba a cartilha de 1 página com cardápio-modelo da semana + lista de compras, direto no seu WhatsApp.</p>
+<a href="https://wa.me/5521999776263?text=QUERO%20O%20CARD%C3%81PIO%20DA%20SEMANA">Receber no WhatsApp</a>
+</div>
+</div></section>
+
+<section class="faq" style="padding-top:0"><div class="wrap">
+<h2>Perguntas diretas, respostas diretas</h2>
+<details><summary>Preciso saber cozinhar bem?</summary><p>Não. As receitas são de cozinha de casa, com passo a passo simples e ingredientes do mercado comum.</p></details>
+<details><summary>Funciona para quem mora sozinho?</summary><p>Sim. O cardápio e a planilha se ajustam ao tamanho da casa — o que muda é a quantidade, não o método.</p></details>
+<details><summary>Preciso de computador?</summary><p>Não. As aulas e a planilha funcionam no celular.</p></details>
+<details><summary>A economia é garantida?</summary><p>Nenhum valor é prometido. A planilha calcula o custo da sua marmita com os preços que você pagou — é esse número que mostra a sua economia real, comparada com o que você gasta hoje.</p></details>
+<details><summary>É pré-venda. Recebo o quê agora?</summary><p>Você entra com o M0 (diagnóstico), a planilha guiada do M3 e a cartilha de 1 página. Os demais módulos liberam no cronograma declarado acima, com aviso antes de qualquer mudança.</p></details>
+<details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia para pedir o reembolso integral pela plataforma.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+Semana Barata · Suporte: atendimento@motoristas.app.br · WhatsApp 21 99977-6263<br>
+Conteúdo educativo de organização da alimentação da casa. Não é orientação médica nem dieta.
+</div></footer>
+
+<script>
+function fmt(v){return v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});}
+function calc(){
+  var c=parseFloat(document.getElementById("compra").value)||0;
+  var q=parseFloat(document.getElementById("qtd").value)||0;
+  var d=parseFloat(document.getElementById("delivery").value)||0;
+  var el=document.getElementById("saida");
+  if(q<=0){el.innerHTML="Informe quantas marmitas a compra rende.";return;}
+  var unit=c/q, del=q*d;
+  el.innerHTML="Sua marmita custa <b>"+fmt(unit)+"</b><br>"+q+" marmitas em casa: "+fmt(c)+" · as mesmas "+q+" refeições em delivery: "+fmt(del)+"<br>Diferença nesta semana: <b>"+fmt(del-c)+"</b>";
+}
+["compra","qtd","delivery"].forEach(function(id){document.getElementById(id).addEventListener("input",calc);});
+calc();
+</script>
+</body>
+</html>
