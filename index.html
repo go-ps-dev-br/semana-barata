@@ -102,8 +102,27 @@ footer{background:var(--navy);color:#C9D8C9;padding:24px 0;font-size:13.5px;text
 <section style="padding-top:0"><div class="wrap">
 <div class="wa">
 <h2 style="margin-bottom:6px">Quer primeiro o cardápio gratuito?</h2>
-<p>Receba a cartilha de 1 página com cardápio-modelo da semana + lista de compras, direto no seu WhatsApp.</p>
-<a href="https://wa.me/5521999776263?text=QUERO%20O%20CARD%C3%81PIO%20DA%20SEMANA">Receber no WhatsApp</a>
+<p>Deixe seu contato e baixe a cartilha de 1 página com cardápio-modelo da semana + lista de compras.</p>
+<form id="lead" action="https://docs.google.com/forms/d/e/1FAIpQLSdmxqjJU6nqJOLFbDZQ88isHWGA8QM8rqMEklzgIzEgNrm3Ig/formResponse" method="POST" target="oculto" style="text-align:left;margin-top:12px">
+<label style="display:block;font-size:14px;margin:10px 0 4px">Nome</label>
+<input name="entry.224687322" required style="width:100%;padding:12px;border:1.5px solid #C9D8C9;border-radius:8px;font-size:16px">
+<label style="display:block;font-size:14px;margin:10px 0 4px">WhatsApp (com DDD)</label>
+<input name="entry.1032601260" required inputmode="tel" style="width:100%;padding:12px;border:1.5px solid #C9D8C9;border-radius:8px;font-size:16px">
+<label style="display:block;font-size:14px;margin:10px 0 4px">E-mail</label>
+<input name="entry.598613452" required type="email" style="width:100%;padding:12px;border:1.5px solid #C9D8C9;border-radius:8px;font-size:16px">
+<label style="display:block;font-size:14px;margin:12px 0 4px">O que você mais quer receber?</label>
+<label style="display:block;font-size:15px;margin:4px 0"><input type="checkbox" name="entry.1504936051" value="Cardápio da semana"> Cardápio da semana</label>
+<label style="display:block;font-size:15px;margin:4px 0"><input type="checkbox" name="entry.1504936051" value="Marmita barata"> Marmita barata</label>
+<label style="display:block;font-size:15px;margin:4px 0"><input type="checkbox" name="entry.1504936051" value="Aproveitamento de alimentos"> Aproveitamento de alimentos</label>
+<label style="display:block;font-size:15px;margin:4px 0"><input type="checkbox" name="entry.1504936051" value="Lançamentos da Semana Barata"> Lançamentos da Semana Barata</label>
+<button type="submit" style="width:100%;background:var(--green);color:#fff;font-weight:800;font-size:16px;padding:14px;border:0;border-radius:10px;margin-top:14px;cursor:pointer">Receber a cartilha gratuita</button>
+<p class="note" style="margin-top:8px">Seus dados são usados só para enviar a cartilha e novidades da Semana Barata. Sem spam.</p>
+</form>
+<iframe name="oculto" style="display:none"></iframe>
+<div id="ok" style="display:none;margin-top:14px">
+<p><strong>Pronto! Seu cadastro entrou.</strong></p>
+<a href="cartilha-cardapio-semana-1pagina.pdf" download>Baixar a cartilha (PDF)</a>
+</div>
 </div>
 </div></section>
 
@@ -118,7 +137,7 @@ footer{background:var(--navy);color:#C9D8C9;padding:24px 0;font-size:13.5px;text
 </div></section>
 
 <footer><div class="wrap">
-Semana Barata · Suporte: atendimento@motoristas.app.br · WhatsApp 21 99977-6263<br>
+Semana Barata · Suporte: paulosouza.info@gmail.com<br>
 Conteúdo educativo de organização da alimentação da casa. Não é orientação médica nem dieta.
 </div></footer>
 
@@ -135,6 +154,12 @@ function calc(){
 }
 ["compra","qtd","delivery"].forEach(function(id){document.getElementById(id).addEventListener("input",calc);});
 calc();
+document.getElementById("lead").addEventListener("submit",function(){
+  setTimeout(function(){
+    document.getElementById("lead").style.display="none";
+    document.getElementById("ok").style.display="block";
+  },600);
+});
 </script>
 </body>
 </html>
